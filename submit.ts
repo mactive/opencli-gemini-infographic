@@ -10,8 +10,8 @@
  *   opencli gemini submit ./prompts.md --url https://gemini.google.com/app/xxx
  *   opencli gemini submit ./prompts.md --url https://gemini.google.com/app/xxx --start 5
  */
-import { cli, Strategy } from '@jackwener/opencli';
-import type { IPage, CommandArgs } from '@jackwener/opencli';
+import { cli, Strategy } from '@jackwener/opencli/registry';
+import type { IPage, CommandArgs } from '@jackwener/opencli/registry';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 

@@ -10,8 +10,8 @@
  *   opencli gemini download --url https://gemini.google.com/app/xxx
  *   opencli gemini download --url https://gemini.google.com/app/xxx --start 3
  */
-import { cli, Strategy } from '@jackwener/opencli';
-import type { IPage, CommandArgs } from '@jackwener/opencli';
+import { cli, Strategy } from '@jackwener/opencli/registry';
+import type { IPage, CommandArgs } from '@jackwener/opencli/registry';
 
 /** Poll until a JS expression returns truthy, or timeout. */
 async function pollUntil(

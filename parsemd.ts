@@ -9,7 +9,7 @@
  *   opencli gemini parsemd ./prompts.md
  *   opencli gemini parsemd ./prompts.md --start 5
  */
-import { cli, Strategy } from '@jackwener/opencli';
+import { cli, Strategy } from '@jackwener/opencli/registry';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 
