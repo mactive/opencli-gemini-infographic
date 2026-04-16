@@ -1,0 +1,13 @@
+{
+  "name": "opencli-gemini",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "OpenCLI plugin for Google Gemini — parsemd, submit, download",
+  "peerDependencies": {
+    "@jackwener/opencli": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@jackwener/opencli": ">=1.0.0",
+    "typescript": "^5.0.0"
+  }
+}
